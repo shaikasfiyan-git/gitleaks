@@ -10,7 +10,7 @@ pool:
 
 variables:
   azureServiceConnection: 'manual azure service connection'    # your service connection name
-  keyVaultName: 'keyvaultjulygitleaks'         # your Key Vault name
+  keyVaultName: 'keyvaultjulygitleaks123'         # your Key Vault name
 
 stages:
 - stage: SecretScan
